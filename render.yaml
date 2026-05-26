@@ -1,0 +1,14 @@
+services:
+  - type: web
+    name: voisebot
+    env: docker
+    dockerfilePath: ./Dockerfile
+    healthCheckPath: /health
+    autoDeploy: true
+    envVars:
+      - key: BOT_TOKEN
+        sync: false          # Dashboard'da qo'lda kiritiladi
+      - key: VOSK_MODEL_LANG
+        value: uz            # uz | ru | en
+      - key: PORT
+        value: 8000

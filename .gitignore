@@ -1,0 +1,32 @@
+# Muhit sozlamalari
+.env
+
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+.Python
+venv/
+.venv/
+*.egg-info/
+dist/
+build/
+
+# Vosk modellari (katta fayllar — git'ga yuklanmaydi)
+vosk-model-*/
+*.zip
+
+# Foydalanuvchi sozlamalari (restart'da saqlanadi, lekin git'ga yuklanmaydi)
+user_settings.json
+
+# Vaqtinchalik audio fayllar
+*.ogg
+*.wav
+*.mp3
+*.tmp
+*.src
+
+# OS
+.DS_Store
+Thumbs.db
